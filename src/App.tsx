@@ -10,7 +10,7 @@ import { Logo } from './components/Logo';
 import { PlotSwitcher } from './components/PlotSwitcher';
 
 function App() {
-  const [currentMapId, setCurrentMapId] = useState<string>('palm-meadows');
+  const [currentMapId, setCurrentMapId] = useState<string>('sunset-valley');
   const [activeFilter, setActiveFilter] = useState<FilterStatus>('NONE');
   const [selectedPlotId, setSelectedPlotId] = useState<string | null>(null);
   const [hoveredPlotId, setHoveredPlotId] = useState<string | null>(null);

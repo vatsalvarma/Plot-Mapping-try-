@@ -233,7 +233,7 @@ export const PLOTS_SUNSET_VALLEY: PlotData[] = [
     id: 'sunset-35',
     number: 35,
     status: 'SOLD',
-    points: '772,586 918,583 928,715 770,705',
+    points: '772,586 918,583 928,675 770,685',
     area: '6,800 sq.ft',
     price: '$340,000',
     dimensions: { n: '75ft', s: '80ft', e: '85ft', w: '85ft' },
@@ -243,7 +243,7 @@ export const PLOTS_SUNSET_VALLEY: PlotData[] = [
     id: 'sunset-34',
     number: 34,
     status: 'BOOKED',
-    points: '918,583 1040,583 1052,705 928,705',
+    points: '918,583 1040,583 1052,667 928,675',
     area: '6,700 sq.ft',
     price: '$335,000',
     dimensions: { n: '75ft', s: '80ft', e: '85ft', w: '85ft' },
@@ -579,9 +579,9 @@ export const MAP_MOUNTAIN_PANORAMA: PlotMap = {
 };
 
 export const ALL_MAPS: PlotMap[] = [
-  MAP_PALM_MEADOWS,
   MAP_SUNSET_VALLEY,
+  MAP_PALM_MEADOWS,
   MAP_MOUNTAIN_PANORAMA
 ];
 
-export const PLOTS: PlotData[] = PLOTS_PALM_MEADOWS;
+export const PLOTS: PlotData[] = PLOTS_SUNSET_VALLEY;

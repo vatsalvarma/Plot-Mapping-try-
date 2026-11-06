@@ -17,10 +17,10 @@ const statusColors = {
 };
 
 export function PlotOverlay({ currentMap, activeFilter, selectedPlot, onPlotClick, onPlotHover }: PlotOverlayProps) {
-  const isSunsetValley = currentMap.id === 'sunset-valley';
-  const defaultStrokeWidth = isSunsetValley ? 0.01 : 2;
-  const hoverStrokeWidth = isSunsetValley ? 1.4 : 2.5;
-  const selectedStrokeWidth = isSunsetValley ? [1.2, 2.2, 1.2] : [2.5, 4.5, 2.5];
+  const isLayoutMap = currentMap.id === 'sunset-valley' || currentMap.id === 'palm-meadows';
+  const defaultStrokeWidth = isLayoutMap ? 0.01 : 2;
+  const hoverStrokeWidth = isLayoutMap ? 0.01 : 2.5;
+  const selectedStrokeWidth = isLayoutMap ? 0.01 : 2;
 
   return (
     <div className="absolute inset-0 pointer-events-none z-10 w-full h-full">
@@ -48,7 +48,7 @@ export function PlotOverlay({ currentMap, activeFilter, selectedPlot, onPlotClic
                 onPointerLeave={() => onPlotHover?.(null)}
                 points={plot.points}
                 whileHover={{ 
-                  filter: isSunsetValley
+                  filter: isLayoutMap
                     ? 'drop-shadow(0 0 8px rgba(255,255,255,0.8))'
                     : 'drop-shadow(0 0 15px rgba(255,255,255,0.9))',
                   strokeWidth: hoverStrokeWidth
@@ -56,7 +56,11 @@ export function PlotOverlay({ currentMap, activeFilter, selectedPlot, onPlotClic
                 animate={isSelected ? { 
                   strokeWidth: selectedStrokeWidth, 
                   opacity: [1, 0.8, 1], 
-                  filter: [
+                  filter: isLayoutMap ? [
+                    'drop-shadow(0 0 8px rgba(255,255,255,0.8))', 
+                    'drop-shadow(0 0 15px rgba(255,255,255,0.95))', 
+                    'drop-shadow(0 0 8px rgba(255,255,255,0.8))'
+                  ] : [
                     'drop-shadow(0 0 15px rgba(255,255,255,0.8))', 
                     'drop-shadow(0 0 30px rgba(255,255,255,1))', 
                     'drop-shadow(0 0 15px rgba(255,255,255,0.8))'
