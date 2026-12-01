@@ -1,4 +1,6 @@
- # React + TypeScript + Vite 
+ # https://vatsalvarma.github.io/Plot-Mapping-try-/
+ <img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/8fd41c97-3b46-40b9-9ff7-2c79af351bdd" />
+
  
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
